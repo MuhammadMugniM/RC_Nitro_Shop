@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">UI TokoRC</string>
+    <string name="rc_plane">RC Plane</string>
+    <string name="rc_car">RC Car</string>
+    <string name="rc_boat">RC Boat</string>
+    <string name="cari_langsung">Cari Langsung...</string>
+</resources>
