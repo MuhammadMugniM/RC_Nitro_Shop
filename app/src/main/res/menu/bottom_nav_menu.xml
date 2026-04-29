@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_beranda"
+        android:icon="@drawable/home_app_logo_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/nav_kategori"
+        android:icon="@drawable/outline_dashboard_24"
+        android:title="Kategori" />
+    <item
+        android:id="@+id/nav_keranjang"
+        android:icon="@drawable/shopping_cart_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        android:title="Keranjang" />
+    <item
+        android:id="@+id/nav_wishlist"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Wishlist" />
+    <item
+        android:id="@+id/nav_akun"
+        android:icon="@drawable/outline_contacts_product_24"
+        android:title="Akun" />
+</menu>

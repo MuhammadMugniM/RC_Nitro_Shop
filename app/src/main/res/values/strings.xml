@@ -1,7 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">UI TokoRC</string>
+    <string name="app_name">RC Nitro Shop</string>
     <string name="rc_plane">RC Plane</string>
     <string name="rc_car">RC Car</string>
     <string name="rc_boat">RC Boat</string>
-    <string name="cari_langsung">Cari Langsung...</string>
+    <string name="tagline">Kecepatan Tanpa Batas</string>
+    <string name="welcome_title">Selamat Datang!</string>
+    <string name="welcome_subtitle">Masukkan namamu untuk mulai belanja RC terbaik</string>
+    <string name="hint_nama">Nama Kamu...</string>
+    <string name="btn_masuk">MASUK SEKARANG</string>
+    <string name="search_hint">Cari produk RC...</string>
+    <string name="kategori_label">Pilih Kategori</string>
+    <string name="profile_title">Profil Developer</string>
+    <string name="detail_spesifikasi">Spesifikasi Teknis</string>
+    <string name="detail_deskripsi">Deskripsi Produk</string>
+    <string name="btn_beli">TAMBAH KE KERANJANG</string>
+    <string name="back">Kembali</string>
 </resources>
